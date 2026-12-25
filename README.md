@@ -27,7 +27,7 @@ to the Soviet 64-pin **SNP58-64 (СНП58-64)** BK expansion connector (`X1`).
 ## Repository layout
 
 - `ocbk_mpi.kicad_pro`, `ocbk_mpi.kicad_sch`, `ocbk_mpi.kicad_pcb` — KiCad project, schematic, and PCB layout
-- `lib/` — custom SNP58-64 symbol, footprint, and 3D STEP model
+- `lib/` — custom libraries (SNP58-64 symbol, footprint, and 3D STEP model; MSX cartridge edge footprint)
 - `gerber/` — manufacturing Gerber, Excellon drill, and `.gbrjob` files
 - `enclosure/scad/` — OpenSCAD sources for the top and bottom shell halves
 - `enclosure/stl/` — printable STL models for the enclosure
