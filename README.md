@@ -32,3 +32,7 @@ to the Soviet 64-pin **SNP58-64 (СНП58-64)** BK expansion connector (`X1`).
 - `enclosure/scad/` — OpenSCAD sources for the top and bottom shell halves
 - `enclosure/stl/` — printable STL models for the enclosure
 - `img/` — board render
+
+## License
+
+MIT - see [LICENSE](LICENSE).
