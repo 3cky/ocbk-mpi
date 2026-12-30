@@ -1,4 +1,6 @@
-# ocbk_mpi
+# ocbk-mpi
+
+**English** | [Русский](README_ru.md)
 
 OneChipBook cartridge slot adapter for connecting Elektronika BK-0010 / BK-0011M
 MPI (МПИ) expansion hardware, designed for use with the
@@ -18,7 +20,7 @@ to the Soviet 64-pin **SNP58-64 (СНП58-64)** BK expansion connector (`X1`).
 
 | Designator | Qty | Value / Part | Package / Footprint |
 |---|---|---|---|
-| `X1` | 1 | SNP58-64 (СНП58-64) | 64-pin right-angle THT (`lib:SNP58_64`) |
+| `X1` | 1 | SNP58-64 (СНП58-64В-23-2-В) | 64-pin right-angle THT (`lib:SNP58_64`) |
 | `Q1`–`Q4` | 4 | BSS138 | SOT-23 |
 | `R1`–`R5` | 5 | 1 kΩ | 0805 |
 | `C1` | 1 | 100 µF 10 V | SMD electrolytic 6.3 × 5.8 mm |
